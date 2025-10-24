@@ -1,0 +1,6 @@
+#browser
+browser = Chrome;
+
+#credentials
+username ="Tester";
+password = "test";
